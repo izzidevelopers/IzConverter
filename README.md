@@ -149,4 +149,4 @@ Built with care by **Izzi Developers Inc.**
 
 c 2026 Izzi Developers Inc. - Released under the [MIT License](LICENSE).
 
-<p align="center"><sub>Made with care - not AI-slop filler</sub></p>
+<p align="center"><sub>Made with care</sub></p>
